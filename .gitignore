@@ -1,0 +1,8 @@
+# Reference video from Pinterest: not ours to publish
+_ref/
+# Raw images scraped from premiumnw.com (53 MB). Optimised copies live in site/assets/img/opt.
+site/assets/img/current/
+site/assets/img/gallery.html
+# Local Claude settings
+.claude/settings.local.json
+__pycache__/

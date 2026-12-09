@@ -1,0 +1,426 @@
+{
+ "land-bed-tall": {
+  "w": 736,
+  "h": 1104,
+  "widths": [
+   480,
+   736
+  ],
+  "alpha": false
+ },
+ "land-curb": {
+  "w": 736,
+  "h": 736,
+  "widths": [
+   480,
+   736
+  ],
+  "alpha": false
+ },
+ "land-planting": {
+  "w": 1264,
+  "h": 522,
+  "widths": [
+   480,
+   960,
+   1264
+  ],
+  "alpha": false
+ },
+ "land-fence": {
+  "w": 2560,
+  "h": 1270,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "alpha": false
+ },
+ "land-backyard": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "alpha": false
+ },
+ "land-lawn-house": {
+  "w": 832,
+  "h": 1248,
+  "widths": [
+   480,
+   832
+  ],
+  "alpha": false
+ },
+ "land-irrigation": {
+  "w": 736,
+  "h": 1308,
+  "widths": [
+   480,
+   736
+  ],
+  "alpha": false
+ },
+ "tree-arborist": {
+  "w": 2560,
+  "h": 1524,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "alpha": false
+ },
+ "tree-pruning": {
+  "w": 2688,
+  "h": 1592,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "alpha": false
+ },
+ "tree-stump": {
+  "w": 1800,
+  "h": 1800,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "alpha": false
+ },
+ "tree-fallen": {
+  "w": 4096,
+  "h": 2731,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "alpha": false
+ },
+ "tree-logs": {
+  "w": 623,
+  "h": 340,
+  "widths": [
+   480,
+   623
+  ],
+  "alpha": false
+ },
+ "tree-clearing": {
+  "w": 1040,
+  "h": 430,
+  "widths": [
+   480,
+   960,
+   1040
+  ],
+  "alpha": true
+ },
+ "plumb-trap": {
+  "w": 4096,
+  "h": 2731,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "alpha": false
+ },
+ "plumb-hero": {
+  "w": 4096,
+  "h": 2730,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "alpha": false
+ },
+ "plumb-basement": {
+  "w": 4096,
+  "h": 2731,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "alpha": false
+ },
+ "plumb-wall": {
+  "w": 2157,
+  "h": 1440,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "alpha": false
+ },
+ "plumb-pipes": {
+  "w": 4096,
+  "h": 2731,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "alpha": false
+ },
+ "plumb-white": {
+  "w": 1626,
+  "h": 1080,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "alpha": false
+ },
+ "wh-tankless-install": {
+  "w": 1000,
+  "h": 1000,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alpha": false
+ },
+ "wh-tankless": {
+  "w": 1400,
+  "h": 1208,
+  "widths": [
+   480,
+   960,
+   1400
+  ],
+  "alpha": false
+ },
+ "wh-tank-wall": {
+  "w": 628,
+  "h": 428,
+  "widths": [
+   480,
+   628
+  ],
+  "alpha": true
+ },
+ "wh-plumber-a": {
+  "w": 1432,
+  "h": 852,
+  "widths": [
+   480,
+   960,
+   1432
+  ],
+  "alpha": false
+ },
+ "wh-plumber-b": {
+  "w": 1432,
+  "h": 852,
+  "widths": [
+   480,
+   960,
+   1432
+  ],
+  "alpha": false
+ },
+ "wh-flange": {
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "alpha": false
+ },
+ "wh-repair": {
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "alpha": false
+ },
+ "wh-install": {
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "alpha": false
+ },
+ "wh-brand": {
+  "w": 1800,
+  "h": 900,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "alpha": false
+ },
+ "build-framing": {
+  "w": 1920,
+  "h": 1440,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "alpha": false
+ },
+ "build-bath": {
+  "w": 627,
+  "h": 348,
+  "widths": [
+   480,
+   627
+  ],
+  "alpha": true
+ },
+ "build-bath-2": {
+  "w": 621,
+  "h": 342,
+  "widths": [
+   480,
+   621
+  ],
+  "alpha": false
+ },
+ "build-deck": {
+  "w": 2100,
+  "h": 1440,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "alpha": false
+ },
+ "build-door": {
+  "w": 1254,
+  "h": 836,
+  "widths": [
+   480,
+   960,
+   1254
+  ],
+  "alpha": false
+ },
+ "build-paint": {
+  "w": 1254,
+  "h": 836,
+  "widths": [
+   480,
+   960,
+   1254
+  ],
+  "alpha": false
+ },
+ "mascot-think": {
+  "w": 992,
+  "h": 1377,
+  "widths": [
+   480,
+   960,
+   992
+  ],
+  "alpha": true
+ },
+ "mascot-peek": {
+  "w": 867,
+  "h": 473,
+  "widths": [
+   480,
+   867
+  ],
+  "alpha": true
+ },
+ "mascot-thumbs": {
+  "w": 1210,
+  "h": 1340,
+  "widths": [
+   480,
+   960,
+   1210
+  ],
+  "alpha": true
+ },
+ "mascot-present": {
+  "w": 897,
+  "h": 960,
+  "widths": [
+   480,
+   897
+  ],
+  "alpha": true
+ },
+ "logo": {
+  "w": 213,
+  "h": 90
+ },
+ "land-gardener": {
+  "w": 1263,
+  "h": 842,
+  "widths": [
+   480,
+   960,
+   1263
+  ],
+  "alpha": false
+ },
+ "land-mow": {
+  "w": 3532,
+  "h": 3207,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "alpha": false
+ },
+ "plumb-engineer": {
+  "w": 2560,
+  "h": 1706,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "alpha": false
+ },
+ "plumb-tech": {
+  "w": 8000,
+  "h": 5333,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "alpha": false
+ },
+ "build-room": {
+  "w": 1024,
+  "h": 768,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "alpha": false
+ }
+}
